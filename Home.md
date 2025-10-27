@@ -6,16 +6,18 @@ Overview
 - All recipes are viewable in-game using recipe viewers like [REI](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items) (or the vanilla recipe book).
 
 ### 🛠️ Quartz Tool Stats
-| Item             | Type    | Durability | Mining Speed | Attack | Attack Speed | Enchantability |
-|------------------|---------|-----------:|-------------:|------:|-------------:|---------------:|
-| Quartz Sword     | Sword   | 183        | 9.0          | 6.0   | 1.6          | 18             |
-| Quartz Shovel    | Shovel  | 183        | 9.0          | 4.5   | 1.0          | 18             |
-| Quartz Pickaxe   | Pickaxe | 183        | 9.0          | 4.0   | 1.2          | 18             |
-| Quartz Axe       | Axe     | 183        | 9.0          | 9.0   | 0.9          | 18             |
-| Quartz Hoe       | Hoe     | 183        | 9.0          | 1.0   | 3.0          | 18             |
+| Item             | Type    | Mining Level | Durability | Mining Speed | Attack | Attack Speed | Enchantability |
+|------------------|---------|-------------:|-----------:|-------------:|------:|-------------:|---------------:|
+| Quartz Sword     | Sword   | 2            | 183        | 9.0          | 6.0   | 1.6          | 18             |
+| Quartz Shovel    | Shovel  | 2            | 183        | 9.0          | 4.5   | 1.0          | 18             |
+| Quartz Pickaxe   | Pickaxe | 2            | 183        | 9.0          | 4.0   | 1.2          | 18             |
+| Quartz Axe       | Axe     | 2            | 183        | 9.0          | 9.0   | 0.9          | 18             |
+| Quartz Hoe       | Hoe     | 2            | 183        | 9.0          | 1.0   | 3.0          | 18             |
+| Iron Tools       | All     | 2            | 250        | 6.0          | Same  | Same         | 14             |
 
 Player tips — why these tool stats matter
-- High mining speed (9.0) means tools break suitable blocks faster, so tasks like clearing stone, excavating, and gathering are noticeably quicker than lower-speed tools.
+- Mining level: tells you which blocks the tool can successfully harvest (e.g., quartz and iron tools at mining level 2 can mine iron-tier blocks and lower).
+- Mining speed: higher mining speed (Quartz 9.0, Iron 6.0, Diamond 8.0) means faster block breaking on effective blocks. Quartz outpaces iron and sits at/above diamond in speed, making it excellent for large clearances and repetitive block breaking.
 - Good durability (183) + decent enchantability (18) means quartz tools are both long-lasting and enchant-friendly — they pair well with Unbreaking and Mending to become effectively renewable.
 - The mod's quartz resources (ores, geodes, and craftable storage blocks) make quartz tools and materials straightforward to restock, supporting prolonged use and large builds.
 
@@ -26,9 +28,10 @@ Player tips — why these tool stats matter
 | Quartz Chestplate  | Chest  | 5                       | 176               | 18             | 0.0       | 0.0                  |
 | Quartz Leggings    | Legs   | 4                       | 165               | 18             | 0.0       | 0.0                  |
 | Quartz Boots       | Feet   | 2                       | 143               | 18             | 0.0       | 0.0                  |
-| Quartz Horse Armor | Horse  | 5 (body value)          | N/A (animal armor) | 18            | N/A       | N/A                  |
+| Quartz Horse Armor | Horse  | 5                       | N/A               | 18             | N/A       | N/A                  |
+| Iron Armor         | All    | 2 + 6 + 5 + 2           | 206 (average)     | 9              | 0.0       | 0.0                  |
 
-- Full set total: 2 + 5 + 4 + 2 = 13 armor points (6.5 full armor icons).
+- Full set total: 2 + 5 + 4 + 2 = 13 armor points (6.5 full armor icons). Comparing it to Iron, which is 2 + 6 + 5 + 2 = 15 armor points (7.5 full armor icons), Quartz is slightly less defensive than Iron, but far more enchantable.
 - Repairing: use vanilla Quartz on an anvil to repair quartz armor.
 
 ### 🌍 Overworld Generation
