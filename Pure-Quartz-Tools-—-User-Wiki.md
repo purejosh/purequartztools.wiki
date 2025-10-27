@@ -1,5 +1,3 @@
-# Pure Quartz Tools — User Wiki
-
 Overview
 - Pure Quartz Tools adds a full quartz toolset, quartz armor (including horse armor), quartz-based food items, and a number of quartz building blocks and materials that interact with the smithing table.
 - All quartz tools and armor are repaired using the vanilla Minecraft Quartz item.
