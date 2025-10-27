@@ -3,7 +3,7 @@
 Overview
 - Pure Quartz Tools adds a full quartz toolset, quartz armor (including horse armor), quartz-based food items, and a number of quartz building blocks and materials that interact with the smithing table.
 - All quartz tools and armor are repaired using the vanilla Minecraft Quartz item.
-- All recipes are viewable in-game using recipe viewers like REI (or the vanilla recipe book).
+- All recipes are viewable in-game using recipe viewers like [REI](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items) (or the vanilla recipe book).
 
 ### 🛠️ Quartz Tool Stats
 | Item             | Type    | Durability | Mining Speed | Attack | Attack Speed | Enchantability |
@@ -40,7 +40,7 @@ Player tips — why these tool stats matter
 - Quartz Sand: decorative block, smeltable to glass, and also acts as a storage block for Quartz Dust.
 - Quartz Dust: an ingredient for other items, can be crafted into Quartz Sand.
 - Quartz Glass: obtained by smelting / blasting Quartz Sand; Quartz Glass Panes craft from Quartz Glass.
-- Decorative and building blocks (Quartz Wall, Quartz Stairs, Quartz Slabs, Quartz Pillars, Quartz Lanterns, Quartz Soul Lanterns, Quartz Lamp, etc.) use the usual vanilla-style recipes. Use REI or the vanilla recipe book to see exact crafting layouts.
+- Decorative and building blocks (Quartz Wall, Quartz Stairs, Quartz Slabs, Quartz Pillars, Quartz Lanterns, Quartz Soul Lanterns, Quartz Lamp, etc.) use the usual vanilla-style recipes. Use [REI](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items) or the vanilla recipe book to see exact crafting layouts.
 - Quartz Blossom: decorative plant that can appear in geodes.
 
 ### 🐴 Quartz Horse Armor
@@ -51,5 +51,5 @@ Player tips — why these tool stats matter
 - Quartz Apple: crafted by surrounding an Apple with Nether Quartz in the crafting table (Apple center + 8 Nether Quartz). Gives Fire Resistance I for 60s and Absorption I for 120s.
 - Quartz Carrot: crafted by surrounding a Carrot with Quartz Dust (Carrot center + 8 Quartz Dust). Slightly less beneficial than a Golden Carrot.
 - Quartz Dust: obtained by processing Nether Quartz through a Stonecutter (or equivalent processing method in-game).
-- Quartz Upgrade Smithing Template: craftable from leather and quartz (see REI or the recipe book in-game).
+- Quartz Upgrade Smithing Template: craftable from leather and quartz (see [REI](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items) or the recipe book in-game).
 - Quartz Horse Armor: see section above.
