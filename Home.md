@@ -53,6 +53,6 @@ Player tips — why these tool stats matter
 ### 🪙 Items
 - Quartz Apple: crafted by surrounding an Apple with Nether Quartz in the crafting table (Apple center + 8 Nether Quartz). Gives Fire Resistance I for 60s and Absorption I for 120s.
 - Quartz Carrot: crafted by surrounding a Carrot with Quartz Dust (Carrot center + 8 Quartz Dust). Slightly less beneficial than a Golden Carrot.
-- Quartz Dust: obtained by processing Nether Quartz through a Stonecutter (or equivalent processing method in-game).
+- Quartz Dust: obtained by processing Nether Quartz through a Stonecutter.
 - Quartz Upgrade Smithing Template: craftable from leather and quartz (see [REI](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items) or the recipe book in-game).
 - Quartz Horse Armor: see section above.
